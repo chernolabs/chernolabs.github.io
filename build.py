@@ -13,7 +13,7 @@ from markupsafe import Markup, escape
 
 RAIZ = Path(__file__).parent
 SALIDA = RAIZ / "_site"
-NAV = [("sobre", {"es": "El grupo", "en": "The group"}), ("lineas", {"es": "Líneas", "en": "Research"}),
+NAV = [("inicio", {"es": "Inicio", "en": "Home"}), ("lineas", {"es": "Líneas", "en": "Research"}),
        ("herramientas", {"es": "Herramientas", "en": "Tools"}), ("integrantes", {"es": "Integrantes", "en": "People"}),
        ("publicaciones", {"es": "Publicaciones", "en": "Publications"}), ("novedades", {"es": "Novedades", "en": "News"}),
        ("contacto", {"es": "Contacto", "en": "Contact"})]

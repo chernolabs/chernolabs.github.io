@@ -16,12 +16,12 @@ aparece una cruz roja con el archivo, la entrada y el campo a corregir.
 |---|---|
 | `grupo.yml` | Nombre, email, textos de la portada y de «Sobre el grupo» |
 | `numeros.yml` | Panel «En números» |
-| `lineas.yml` | Líneas de investigación |
+| `lineas.yml` | Líneas de investigación (y sus tarjetas en la portada) |
 | `futuro.yml` | Hacia dónde vamos |
 | `herramientas.yml` | Herramientas |
 | `integrantes.yml` / `ex-integrantes.yml` | Integrantes y «Pasaron por el grupo» |
 | `publicaciones.yml` | Publicaciones (se ordenan solas por año) |
-| `noticias.yml` | Novedades (las nuevas van arriba) |
+| `noticias.yml` | Novedades (las nuevas van arriba; las 3 primeras salen en la portada) |
 | `medios.yml` | En los medios |
 | `contacto.yml` | Panel de contacto |
 

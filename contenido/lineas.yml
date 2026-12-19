@@ -1,5 +1,7 @@
 # Líneas de investigación. En «trabajos» van DOIs de publicaciones.yml.
 # Para cambiar el texto introductorio de la sección, editá «intro».
+# En la portada cada línea aparece como tarjeta con su «presentacion»; si querés otro texto más corto
+# para la tarjeta, agregá un campo «resumen» (opcional).
 # Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
 # Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
 

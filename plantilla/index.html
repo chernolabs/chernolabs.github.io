@@ -19,22 +19,30 @@
 <header class="sub"><div class="w"><nav aria-label="Secciones">{% for id, t in nav %}<a href="#{{ id }}">{{ t|b }}</a>{% endfor %}</nav></div></header>
 <main>
 
-<section class="hero" id="inicio"><div class="w"><div>
+<section class="hero" id="inicio" data-page="inicio"><div class="w"><div>
 <p class="kick">{{ {"es":"Grupo de investigación","en":"Research group"}|b }}</p><h1>{{ grupo.nombre|b }}</h1>
 <p>{{ grupo.heroTexto|b }}</p><p class="who">{{ grupo.heroDirige|b }}</p>
 <div class="cta"><a class="btn" href="#contacto">{{ {"es":"¿Buscás tesis? Escribinos","en":"Looking for a thesis? Write to us"}|b }}</a><a class="mail" href="mailto:{{ grupo.email }}">{{ grupo.email }}</a></div></div>
 {% include "red.svg" %}</div></section>
 
-<section class="s" id="sobre"><div class="w about"><div><h2>{{ {"es":"Sobre el grupo","en":"About the group"}|b }}</h2>
+<section class="s" id="sobre" data-page="inicio"><div class="w about"><div><h2>{{ {"es":"Sobre el grupo","en":"About the group"}|b }}</h2>
 <p>{{ grupo.intro|b }}</p><p>{{ grupo.enfoque|b }}</p>
 <p style="margin-top:28px;color:var(--t1);font-weight:500">{{ {"es":"Algunas preguntas que nos hacemos:","en":"Some questions we ask:"}|b }}</p>
 <ul>{% for q in grupo.preguntas %}<li>{{ q|b }}</li>{% endfor %}</ul>
 <p class="affil">{% for a in grupo.afiliaciones %}{{ a|b }}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
 <aside class="panel" aria-label="Datos"><h3>{{ {"es":"En números","en":"In numbers"}|b }}</h3>{% for n in numeros %}<div><b>{{ n.valor }}</b><span>{{ n.etiqueta|b }}</span></div>{% endfor %}</aside></div></section>
 
-<section class="s lines" id="lineas"><div class="w"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2>
+<section class="s alt" data-page="inicio"><div class="w"><div class="head"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2><a href="#lineas">{{ {"es":"Ver todas","en":"See all"}|b }} →</a></div>
+<div class="cards">{% for l in lineas.lineas %}<article class="card"><h3>{{ l.titulo|b }}</h3><p>{{ (l.resumen or l.presentacion)|b }}</p><a class="more" href="#linea-{{ loop.index }}">{{ {"es":"Más","en":"More"}|b }} →</a></article>
+{% endfor %}</div></div></section>
+
+<section class="s" data-page="inicio"><div class="w"><div class="head"><h2>{{ {"es":"Novedades","en":"News"}|b }}</h2><a href="#novedades">{{ {"es":"Todas las novedades","en":"All news"}|b }} →</a></div>
+<div class="cards c3">{% for n in noticias[:3] %}<article class="card"><p class="meta">{{ n.fecha|fecha }} · {{ n.tipo|b }}</p><h3>{{ n.titulo|b }}</h3><p>{{ n.texto|b }}</p>{% if n.url %}<a class="more" href="{{ n.url }}" target="_blank" rel="noopener">{{ {"es":"Leer más","en":"Read more"}|b }} →</a>{% endif %}</article>
+{% endfor %}</div></div></section>
+
+<section class="s lines" id="lineas" data-page="lineas"><div class="w"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2>
 <p class="intro">{{ lineas.intro|b }}</p>
-{% for l in lineas.lineas %}<article class="rl"><div><h3>{{ l.titulo|b }}</h3><p class="lead">{{ l.presentacion|b }}</p>
+{% for l in lineas.lineas %}<article class="rl" id="linea-{{ loop.index }}"><div><h3>{{ l.titulo|b }}</h3><p class="lead">{{ l.presentacion|b }}</p>
 {% if l.resultado %}<div class="res"><b>{{ {"es":"Resultado destacado","en":"Key finding"}|b }}</b><p>{{ l.resultado|b }}</p></div>{% endif %}</div>
 <aside class="side">
 {% if l.metodos %}<h4>{{ {"es":"Métodos","en":"Methods"}|b }}</h4><ul>{% for m in l.metodos %}<li>{{ m|b }}</li>{% endfor %}</ul>{% endif %}
@@ -43,35 +51,36 @@
 </aside></article>
 {% endfor %}</div></section>
 
-<section class="s next dark" id="futuro"><div class="w"><h2>{{ {"es":"Hacia dónde vamos","en":"Where we are heading"}|b }}</h2><p class="intro">{{ futuro.intro|b }}</p>
+<section class="s next dark" id="futuro" data-page="lineas"><div class="w"><h2>{{ {"es":"Hacia dónde vamos","en":"Where we are heading"}|b }}</h2><p class="intro">{{ futuro.intro|b }}</p>
 <div class="ng">{% for f in futuro.objetivos %}<div><h3>{{ f.titulo|b }}</h3><p>{{ f.texto|b }}</p></div>{% endfor %}</div></div></section>
 
-<section class="s" id="herramientas"><div class="w"><h2>{{ {"es":"Herramientas","en":"Tools"}|b }}</h2><div class="rows">
+<section class="s" id="herramientas" data-page="herramientas"><div class="w"><h2>{{ {"es":"Herramientas","en":"Tools"}|b }}</h2><div class="rows">
 {% for t in herramientas %}<div class="row"><div><a class="nm" href="{{ t.enlaces[0].url if t.enlaces else '#' }}" target="_blank" rel="noopener">{{ t.nombre }}</a><span class="where">{{ t.donde|b }}</span></div>
 <div><p>{{ t.descripcion|b }}</p>{% if t.enlaces %}<p class="lk">{% for k in t.enlaces %}<a href="{{ k.url }}" target="_blank" rel="noopener">{{ k.texto|b }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}</div></div>
 {% endfor %}</div></div></section>
 
-<section class="s people" id="integrantes"><div class="w"><h2>{{ {"es":"Integrantes","en":"People"}|b }}</h2><div class="pg">
+<section class="s people" id="integrantes" data-page="integrantes"><div class="w"><h2>{{ {"es":"Integrantes","en":"People"}|b }}</h2><div class="pg">
 {% for m in integrantes %}<article class="pc{% if m.director %} dir{% endif %}">{% if m.foto %}<img class="ph" src="{{ m.foto }}" alt="{{ m.nombre }}">{% else %}<div class="av" aria-hidden="true">{{ m.nombre|ini }}</div>{% endif %}
 <h3>{{ m.nombre }}</h3><p class="r">{{ m.rol|b }}{% if m.desde %} · {{ {"es":"desde","en":"since"}|b }} {{ m.desde }}{% endif %}</p><p>{{ m.tema|b }}</p></article>
 {% endfor %}</div>
 <div class="join"><p>{{ {"es":"¿Te interesa hacer tu tesis de licenciatura o doctorado con nosotros? Escribinos.","en":"Interested in doing your undergraduate or PhD thesis with us? Get in touch."}|b }}</p><a href="mailto:{{ grupo.email }}">{{ grupo.email }}</a></div>
 <div class="alum"><h3>{{ {"es":"Pasaron por el grupo","en":"Former members"}|b }}</h3><div class="ag">{% for m in ex_integrantes %}<div><b>{{ m.nombre }}</b><span>{{ m.rol|b }} · {{ m.periodo }}</span></div>{% endfor %}</div></div></div></section>
 
-<section class="s" id="publicaciones"><div class="w"><h2>{{ {"es":"Publicaciones","en":"Publications"}|b }}</h2><div class="pubs">
+<section class="s" id="publicaciones" data-page="publicaciones"><div class="w"><h2>{{ {"es":"Publicaciones","en":"Publications"}|b }}</h2><div class="pubs">
 {% for p in publicaciones.publicaciones|sort(attribute="anio", reverse=true) %}<article class="pr" lang="en"><div class="y">{{ p.anio }}</div><div><h3>{{ p.titulo }}</h3><p class="au">{{ p.autores|autores }}</p>
 <p class="jr"><i>{{ p.revista }}</i> {{ p.ref }}{% if p.doi %} · <a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">doi:{{ p.doi }}</a>{% endif %}</p></div></article>
 {% endfor %}</div><p class="more">{{ publicaciones.nota|b }}</p></div></section>
 
-<section class="s news" id="novedades"><div class="w"><h2>{{ {"es":"Novedades","en":"News"}|b }}</h2><div class="nl">
+<section class="s news" id="novedades" data-page="novedades"><div class="w"><h2>{{ {"es":"Novedades","en":"News"}|b }}</h2><div class="nl">
 {% for n in noticias %}<article class="ni"><div><div class="f">{{ n.fecha|fecha }}</div><span class="tp">{{ n.tipo|b }}</span></div><div><h3>{{ n.titulo|b }}</h3>
 <p>{{ n.texto|b }}{% if n.url %} <a class="lk" href="{{ n.url }}" target="_blank" rel="noopener">{{ {"es":"Leer más","en":"Read more"}|b }} →</a>{% endif %}</p></div></article>
 {% endfor %}</div></div></section>
 
-<section class="s" id="medios"><div class="w mc"><div><h2>{{ {"es":"En los medios","en":"In the media"}|b }}</h2><div class="media">
+<section class="s" id="medios" data-page="novedades"><div class="w"><h2>{{ {"es":"En los medios","en":"In the media"}|b }}</h2><div class="media">
 {% for m in medios %}<article class="mi"><p class="src">{{ m.fuente }}</p><h3>{% if m.url %}<a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.titulo|b }}</a>{% else %}{{ m.titulo|b }}{% endif %}</h3><p>{{ m.texto|b }}</p></article>
-{% endfor %}</div></div>
-<aside class="contact" id="contacto"><h2>{{ {"es":"Contacto","en":"Contact"}|b }}</h2><p style="margin-top:22px">{{ contacto.texto|b }}</p>
+{% endfor %}</div></div></section>
+
+<section class="s" id="contacto" data-page="contacto"><div class="w"><aside class="contact"><h2>{{ {"es":"Contacto","en":"Contact"}|b }}</h2><p style="margin-top:22px">{{ contacto.texto|b }}</p>
 <p class="lb">{{ {"es":"Correo","en":"Email"}|b }}</p><p><a href="mailto:{{ grupo.email }}">{{ grupo.email }}</a></p>
 <p class="lb">{{ contacto.lugar|b }}</p><p>{{ contacto.direccion|b }}</p>
 <a class="btn" href="mailto:{{ grupo.email }}">{{ {"es":"Escribinos","en":"Write to us"}|b }}</a></aside></div></section>
@@ -88,5 +97,14 @@ document.querySelectorAll('[data-setlang]').forEach(function(btn){btn.setAttribu
 document.title=l==='en'?document.body.dataset.titleEn:document.body.dataset.titleEs}
 document.querySelectorAll('[data-setlang]').forEach(function(btn){btn.addEventListener('click',function(){setLang(btn.dataset.setlang)})});
 setLang(document.documentElement.getAttribute('data-lang')||'es');
+
+// Una «página» por sección: se muestra la del #ancla; sin JavaScript se ve todo seguido.
+var secs=[].slice.call(document.querySelectorAll('[data-page]')),pags=secs.map(function(x){return x.dataset.page});
+function ir(){var h=decodeURIComponent(location.hash.slice(1)),t=h&&document.getElementById(h),c=t&&t.closest('[data-page]');
+var p=pags.indexOf(h)>=0?h:(c?c.dataset.page:'inicio');
+secs.forEach(function(x){x.hidden=x.dataset.page!==p});
+document.querySelectorAll('header.sub nav a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+p?'page':'false')});
+if(t&&pags.indexOf(h)<0&&h!=='inicio')t.scrollIntoView();else window.scrollTo({top:0,behavior:'instant'})}
+addEventListener('hashchange',ir);ir();
 }</script>
 </body></html>

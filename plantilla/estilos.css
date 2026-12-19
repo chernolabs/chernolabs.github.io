@@ -27,7 +27,7 @@ header.sub{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px so
 header.sub .w{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;min-height:56px;flex-wrap:wrap}
 .crumbs{border-bottom:1px solid var(--line)}.crumbs .w{padding-block:10px}.crumb{font-size:14px;line-height:20px;color:var(--t3)}.crumb a{color:var(--t3);text-decoration:none}.crumb b{color:var(--t1);font-weight:500}
 header.sub nav{display:flex;gap:22px;overflow-x:auto}header.sub nav a{color:var(--t1);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap;padding:16px 0;border-bottom:3px solid transparent}
-header.sub nav a:hover{color:var(--teal);border-bottom-color:var(--teal)}
+header.sub nav a:hover,header.sub nav a[aria-current=page]{color:var(--teal);border-bottom-color:var(--teal)}
 
 
 
@@ -138,9 +138,16 @@ footer b{display:block;color:#fff;font:700 19px 'Roboto Condensed';margin-bottom
 #aviso{background:#991b1b;color:#fff;padding:16px 20px;font-size:16px;line-height:24px}
 #aviso code{background:#ffffff26;padding:1px 6px}
 
-.pc .ph{width:76px;height:96px;object-fit:cover;display:block;margin-bottom:18px}
-.news{background:var(--alt)}.nl{margin-top:36px;border-top:1px solid var(--line)}
-.ni{display:grid;grid-template-columns:150px minmax(0,1fr);gap:32px;padding:22px 0;border-bottom:1px solid var(--line)}
-.ni .f{font:700 20px/26px 'Roboto Condensed','Arial Narrow',sans-serif;color:var(--t1)}.ni .tp{display:block;font-size:15px;line-height:22px;color:var(--teal);font-weight:500;margin-top:2px}
-.ni h3{font-size:21px;line-height:27px;margin-bottom:6px}.ni p{margin:0;max-width:72ch}.ni a.lk{font-weight:500;white-space:nowrap}
-@media(max-width:700px){.ni{grid-template-columns:1fr;gap:4px}}
+
+/* Portada: tarjetas de líneas y últimas novedades */
+.alt{background:var(--alt)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 24px;flex-wrap:wrap;margin-bottom:36px}
+.head a{font-weight:500;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.cards.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--teal);padding:24px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:21px;line-height:27px}.card p{margin:0;font-size:15.5px;line-height:24px}
+.card .meta{color:var(--teal);font-weight:500;font-size:14px;line-height:20px}
+.card a.more{margin-top:auto;padding-top:6px;font-weight:500;text-decoration:none}.card a.more:hover{text-decoration:underline}
+#contacto .contact{max-width:560px}
+@media(max-width:1000px){.cards,.cards.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards,.cards.c3{grid-template-columns:1fr}}
