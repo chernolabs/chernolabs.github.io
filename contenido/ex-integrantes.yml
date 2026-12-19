@@ -1,0 +1,89 @@
+# Sección «Pasaron por el grupo».
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+- nombre: Maximiliano Beckel
+  rol:
+    es: Posdoc ANPCyT; doctorado en Biología
+    en: ANPCyT postdoc; PhD in Biology
+  periodo: 2016–2024
+- nombre: Bruno Kaufman
+  rol:
+    es: Doctorado en Física
+    en: PhD in Physics
+  periodo: 2018–2024
+- nombre: Andrés Rabinovich
+  rol:
+    es: Doctorado en Física
+    en: PhD in Physics
+  periodo: 2016–2021
+- nombre: Agustín Passalaqua
+  rol:
+    es: Tesis de licenciatura, Ciencia de Datos
+    en: Undergraduate thesis, Data Science
+  periodo: 2024–2025
+- nombre: Ingrid Heuer
+  rol:
+    es: Tesis de licenciatura, Física
+    en: Undergraduate thesis, Physics
+  periodo: 2022–2023
+- nombre: Bautista Buyatti
+  rol:
+    es: Tesis de licenciatura, Física
+    en: Undergraduate thesis, Physics
+  periodo: 2022–2023
+- nombre: Tomás Vega Waichman
+  rol:
+    es: Tesis de licenciatura, Biología
+    en: Undergraduate thesis, Biology
+  periodo: 2019–2021
+- nombre: María Luz Vercesi
+  rol:
+    es: Tesis de licenciatura, Física
+    en: Undergraduate thesis, Physics
+  periodo: 2019–2021
+- nombre: Santiago Videla
+  rol:
+    es: Posdoc CONICET
+    en: CONICET postdoc
+  periodo: 2015–2017
+- nombre: Victoria Romeo Aznar
+  rol:
+    es: Posdoc CONICET
+    en: CONICET postdoc
+  periodo: 2015–2017
+- nombre: Estefanía Mancini
+  rol:
+    es: Doctorado (codirección)
+    en: PhD (co-supervised)
+  periodo: 2012–2017
+- nombre: Gabriela Petrungaro
+  rol:
+    es: Doctorado (codirección)
+    en: PhD (co-supervised)
+  periodo: 2012–2017
+- nombre: Edgar Altszyler
+  rol:
+    es: Doctorado
+    en: PhD
+  periodo: 2010–2015
+- nombre: Ariel Berenstein
+  rol:
+    es: Doctorado
+    en: PhD
+  periodo: 2010–2015
+- nombre: Daniel Barmak
+  rol:
+    es: Doctorado (codirección)
+    en: PhD (co-supervised)
+  periodo: 2010–2015
+- nombre: Irene Ibañez
+  rol:
+    es: Posdoc CONICET
+    en: CONICET postdoc
+  periodo: 2010–2013
+- nombre: Agustín Arce
+  rol:
+    es: Posdoc (codirección)
+    en: Postdoc (co-supervised)
+  periodo: 2010–2013

@@ -1,0 +1,32 @@
+# Sección «Hacia dónde vamos».
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+intro:
+  es: Para 2026–2030 sumamos aprendizaje profundo e inteligencia artificial a nuestras herramientas, en colaboración con grupos que plantean preguntas biológicas concretas.
+  en: For 2026–2030 we are adding deep learning and artificial intelligence to our toolbox, working with groups that pose concrete biological questions.
+objetivos:
+  - titulo:
+      es: Medicina personalizada
+      en: Personalized medicine
+    texto:
+      es: Redes convolucionales en grafos heterogéneos sobre grafos de conocimiento biomédico, para recomendaciones terapéuticas específicas de contexto.
+      en: Heterogeneous graph convolutional networks on biomedical knowledge graphs, for context-specific therapeutic recommendations.
+  - titulo:
+      es: Reposicionamiento con aprendizaje profundo
+      en: Deep-learning drug repurposing
+    texto:
+      es: Sitios de unión predichos con AlphaFold y embeddings de proteínas para priorizar blancos a escala de proteoma.
+      en: AlphaFold-predicted binding pockets and protein embeddings to prioritise targets at proteome scale.
+  - titulo:
+      es: Modelos interpretables de programas transcripcionales
+      en: Interpretable models of transcriptional programs
+    texto:
+      es: Autoencoders ralos para interpretar modelos fundacionales de célula única, aplicados a la maduración neuronal.
+      en: Sparse autoencoders to interpret single-cell foundation models, applied to neuronal maturation.
+  - titulo:
+      es: IA agéntica en investigación biomédica
+      en: Agentic AI for biomedical research
+    texto:
+      es: Agentes trazables que combinan grafos de conocimiento y literatura para generar y priorizar hipótesis.
+      en: Traceable agents combining knowledge graphs and literature to generate and prioritise hypotheses.

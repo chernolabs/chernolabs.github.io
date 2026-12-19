@@ -1,0 +1,78 @@
+# Herramientas. El nombre enlaza al primer link de «enlaces».
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+- nombre: ASpli
+  donde:
+    es: Paquete de R · Bioinformatics, 2021
+    en: R package · Bioinformatics, 2021
+  descripcion:
+    es: Detecta cambios de splicing alternativo, conocidos y nuevos, en experimentos de RNA-seq con diseños simples, multifactoriales o pareados. 91 citas y más de 19 mil descargas.
+    en: Detects known and novel alternative-splicing changes in RNA-seq experiments with simple, multi-factor or paired designs. 91 citations and over 19k downloads.
+  enlaces:
+    - texto: Bioconductor
+      url: https://bioconductor.org/packages/3.24/bioc/html/ASpli.html
+    - texto:
+        es: Artículo
+        en: Paper
+      url: https://doi.org/10.1093/bioinformatics/btab141
+- nombre: scX
+  donde:
+    es: Aplicación interactiva · Bioinformatics Advances, 2024
+    en: Interactive app · Bioinformatics Advances, 2024
+  descripcion:
+    es: Permite a grupos experimentales explorar sus datos de célula única sin programar.
+    en: Lets experimental groups explore their single-cell data without coding.
+  enlaces:
+    - texto:
+        es: Artículo
+        en: Paper
+      url: https://doi.org/10.1093/bioadv/vbae062
+- nombre: TDR Targets
+  donde: tdrtargets.org · Nucleic Acids Research, 2020
+  descripcion:
+    es: Prioriza blancos terapéuticos y compuestos para más de 20 patógenos, con 5.300 blancos validados y más de 2 millones de compuestos.
+    en: Prioritises therapeutic targets and compounds for over 20 pathogens, with 5,300 validated targets and over 2 million compounds.
+  enlaces:
+    - texto: tdrtargets.org
+      url: https://tdrtargets.org
+    - texto:
+        es: Artículo
+        en: Paper
+      url: https://doi.org/10.1093/nar/gkz999
+- nombre: GENis
+  donde:
+    es: Código abierto · Fundación Sadosky · FSI Reports, 2020
+    en: Open source · Sadosky Foundation · FSI Reports, 2020
+  descripcion:
+    es: Almacena y compara perfiles genéticos forenses entre jurisdicciones. Funciona en 20 provincias y en instituciones de México, Costa Rica, Perú, Bolivia y Dubái.
+    en: Stores and compares forensic genetic profiles across jurisdictions. Runs in 20 provinces and at institutions in Mexico, Costa Rica, Peru, Bolivia and Dubai.
+  enlaces:
+    - texto:
+        es: Repositorio en GitHub
+        en: GitHub repository
+      url: https://github.com/fundacion-sadosky/genis
+    - texto:
+        es: Fundación Sadosky
+        en: Sadosky Foundation
+      url: http://www.fundacionsadosky.org.ar/genis/
+    - texto:
+        es: Artículo
+        en: Paper
+      url: https://doi.org/10.1016/j.fsir.2020.100132
+- nombre: fbnet
+  donde:
+    es: 'Paquete de R · FSI: Genetics Supplement Series, 2022'
+    en: 'R package · FSI: Genetics Supplement Series, 2022'
+  descripcion:
+    es: Calcula cocientes de verosimilitud en pedigríes complejos con redes bayesianas, hasta cien veces más rápido.
+    en: Computes likelihood ratios in complex pedigrees with Bayesian networks, up to a hundred times faster.
+  enlaces:
+    - texto:
+        es: Documentación
+        en: Documentation
+      url: https://marsicofl.github.io/fbnet/
+    - texto:
+        es: Artículo
+        en: Paper
+      url: https://doi.org/10.1016/j.fsigss.2022.10.008

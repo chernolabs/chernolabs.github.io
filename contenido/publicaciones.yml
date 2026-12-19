@@ -1,0 +1,99 @@
+# Publicaciones. Se ordenan solas por año (las más nuevas primero) y los autores largos se abrevian solos.
+# Para cambiar la nota al pie de la lista, editá «nota».
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+nota:
+  es: Selección de los últimos diez años. En total, 46 artículos.
+  en: Selection from the last ten years. 46 papers in total.
+publicaciones:
+  - anio: 2025
+    titulo: Arabidopsis PRMT5 buffers pre-mRNA splicing and development against genetic variation in donor splice sites
+    autores: Beckel MS, San Martín A, Sánchez SE, Seymour DK, de Leone MJ, Careno DA, Mora-García S, Weigel D, Yanovsky MJ, Chernomoretz A
+    revista: New Phytologist
+    ref: 247(4):1727–1741
+    doi: 10.1111/nph.70293
+  - anio: 2025
+    titulo: Neuronal activity-dependent gene expression is stimulus-specific and changes with neuronal maturation
+    autores: Lukin J, Beckel MS, Pedroncini O, Giusti SA, Di Mauro GC, Linenberg IM, Patop IL, Chernomoretz A, Marín-Burgín A, Kadener S, Refojo D
+    revista: Frontiers in Molecular Neuroscience
+    ref: 18:1609772
+    doi: 10.3389/fnmol.2025.1609772
+  - anio: 2024
+    titulo: The missing person problem through the lens of information theory
+    autores: Marsico F, Sibilla G, Escobar MS, Chernomoretz A
+    revista: 'Forensic Science International: Genetics'
+    ref: 70:103025
+    doi: 10.1016/j.fsigen.2024.103025
+  - anio: 2024
+    titulo: Transcriptional dynamics orchestrating the development and integration of neurons born in the adult hippocampus
+    autores: Rasetto NB, Giacomini D, Berardino AA, Waichman TV, Beckel MS, Di Bella DJ, Brown J, Davies-Sala MG, Gerhardinger C, Lie DC, Arlotta P, Chernomoretz A, Schinder AF
+    revista: Science Advances
+    ref: 10(29):eadp6039
+    doi: 10.1126/sciadv.adp6039
+  - anio: 2024
+    titulo: 'scX: a user-friendly tool for scRNAseq exploration'
+    autores: Waichman TV, Vercesi ML, Berardino AA, Beckel MS, Giacomini D, Rasetto NB, Herrero M, Di Bella DJ, Arlotta P, Schinder AF, Chernomoretz A
+    revista: Bioinformatics Advances
+    ref: 4(1):vbae062
+    doi: 10.1093/bioadv/vbae062
+  - anio: 2023
+    titulo: Conserved and divergent signals in 5′ splice site sequences across fungi, metazoa and plants
+    autores: Beckel M, Kaufman B, Yanovsky MJ, Chernomoretz A
+    revista: PLoS Computational Biology
+    ref: 19(10):e1011540
+    doi: 10.1371/journal.pcbi.1011540
+  - anio: 2022
+    titulo: 'Bayesian networks for DNA-based kinship analysis: functionality and validation of the GENis missing person identification module'
+    autores: Chernomoretz A, Marsico F, Iserte J, Herrera-Piñero M, Escobar MS, Balparda M, Sibilla G
+    revista: 'Forensic Science International: Genetics Supplement Series'
+    ref: 8:131–132
+    doi: 10.1016/j.fsigss.2022.10.008
+  - anio: 2021
+    titulo: A global metagenomic map of urban microbiomes and antimicrobial resistance
+    autores: Danko D, et al.; International MetaSUB Consortium (incl. Chernomoretz A)
+    revista: Cell
+    ref: 184(13):3376–3393
+    doi: 10.1016/j.cell.2021.05.002
+  - anio: 2021
+    titulo: 'ASpli: integrative analysis of splicing landscapes through RNA-Seq assays'
+    autores: Mancini E, Rabinovich A, Iserte J, Yanovsky M, Chernomoretz A
+    revista: Bioinformatics
+    ref: 37(17):2609–2616
+    doi: 10.1093/bioinformatics/btab141
+  - anio: 2020
+    titulo: GENis, an open-source multi-tier forensic DNA information system
+    autores: Chernomoretz A, Balparda M, La Grutta L, Calabrese A, Martínez G, Escobar MS, Sibilla G
+    revista: 'Forensic Science International: Reports'
+    ref: 2:100132
+    doi: 10.1016/j.fsir.2020.100132
+  - anio: 2020
+    titulo: 'TDR Targets 6: driving drug discovery for human pathogens through intensive chemogenomic data integration'
+    autores: Urán-Landaburu L, Berenstein AJ, Videla S, Maru P, Shanmugam D, Chernomoretz A, Agüero F
+    revista: Nucleic Acids Research
+    ref: 48(D1):D992–D1005
+    doi: 10.1093/nar/gkz999
+  - anio: 2019
+    titulo: Community assessment to advance computational prediction of cancer drug combinations in a pharmacogenomic screen
+    autores: Menden MP, Wang D, Mason MJ, et al.; AstraZeneca-Sanger Drug Combination DREAM Consortium (incl. Chernomoretz A)
+    revista: Nature Communications
+    ref: 10(1):2674
+    doi: 10.1038/s41467-019-09799-2
+  - anio: 2017
+    titulo: 'Ultrasensitivity in signaling cascades revisited: linking local and global ultrasensitivity estimations'
+    autores: Altszyler E, Ventura AC, Colman-Lerner A, Chernomoretz A
+    revista: PLoS One
+    ref: 12(6):e0180083
+    doi: 10.1371/journal.pone.0180083
+  - anio: 2017
+    titulo: A report on the International Society for Computational Biology – Latin America (ISCB-LA) Bioinformatics Conference 2016
+    autores: Palopoli N, Monzón AM, Parisi G, Chernomoretz A, Agüero F
+    revista: EMBnet.journal
+    ref: 23:e883
+    doi: 10.14806/ej.23.0.883
+  - anio: 2016
+    titulo: A multilayer network approach for guiding drug repositioning in neglected diseases
+    autores: Berenstein AJ, Magariños MP, Chernomoretz A, Agüero F
+    revista: PLoS Neglected Tropical Diseases
+    ref: 10:e0004300
+    doi: 10.1371/journal.pntd.0004300

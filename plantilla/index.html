@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+{#- Plantilla del sitio. El contenido está en contenido/*.yml; no hace falta tocar este archivo para actualizarlo. -#}
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo de {{ grupo.nombre|es }} · DF-UBA</title>
+<meta name="description" content="{{ grupo.heroTexto|es }}">
+<script>(function(){var l='es';try{l=localStorage.getItem('isbl-lang')||((navigator.language||'es').slice(0,2)==='es'?'es':'en')}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Fira+Sans:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body data-title-es="Grupo de {{ grupo.nombre|es }} · DF-UBA" data-title-en="{{ grupo.nombre|en }} Group · DF-UBA">
+{%- set nav = NAV %}
+<div class="dfbar"><div class="w"><div><b>{{ {"es":"Departamento de Física","en":"Physics Department"}|b }}</b> <span>{{ {"es":"Facultad de Ciencias Exactas y Naturales · UBA","en":"School of Exact and Natural Sciences · UBA"}|b }}</span></div>
+<div class="lang" role="group" aria-label="Idioma / Language"><button data-setlang="es">ES</button><button data-setlang="en">EN</button></div></div></div>
+<div class="crumbs"><div class="w"><div class="crumb"><a href="https://df.uba.ar/areas/fisica-estadistica-biofisica-y-sistemas-complejos/">{{ {"es":"Física Estadística, Biofísica y Sistemas Complejos","en":"Statistical Physics, Biophysics and Complex Systems"}|b }}</a> › <b>{{ grupo.nombre|b }}</b></div></div></div>
+<header class="sub"><div class="w"><nav aria-label="Secciones">{% for id, t in nav %}<a href="#{{ id }}">{{ t|b }}</a>{% endfor %}</nav></div></header>
+<main>
+
+<section class="hero" id="inicio"><div class="w"><div>
+<p class="kick">{{ {"es":"Grupo de investigación","en":"Research group"}|b }}</p><h1>{{ grupo.nombre|b }}</h1>
+<p>{{ grupo.heroTexto|b }}</p><p class="who">{{ grupo.heroDirige|b }}</p>
+<div class="cta"><a class="btn" href="#contacto">{{ {"es":"¿Buscás tesis? Escribinos","en":"Looking for a thesis? Write to us"}|b }}</a><a class="mail" href="mailto:{{ grupo.email }}">{{ grupo.email }}</a></div></div>
+{% include "red.svg" %}</div></section>
+
+<section class="s" id="sobre"><div class="w about"><div><h2>{{ {"es":"Sobre el grupo","en":"About the group"}|b }}</h2>
+<p>{{ grupo.intro|b }}</p><p>{{ grupo.enfoque|b }}</p>
+<p style="margin-top:28px;color:var(--t1);font-weight:500">{{ {"es":"Algunas preguntas que nos hacemos:","en":"Some questions we ask:"}|b }}</p>
+<ul>{% for q in grupo.preguntas %}<li>{{ q|b }}</li>{% endfor %}</ul>
+<p class="affil">{% for a in grupo.afiliaciones %}{{ a|b }}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
+<aside class="panel" aria-label="Datos"><h3>{{ {"es":"En números","en":"In numbers"}|b }}</h3>{% for n in numeros %}<div><b>{{ n.valor }}</b><span>{{ n.etiqueta|b }}</span></div>{% endfor %}</aside></div></section>
+
+<section class="s lines" id="lineas"><div class="w"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2>
+<p class="intro">{{ lineas.intro|b }}</p>
+{% for l in lineas.lineas %}<article class="rl"><div><h3>{{ l.titulo|b }}</h3><p class="lead">{{ l.presentacion|b }}</p>
+{% if l.resultado %}<div class="res"><b>{{ {"es":"Resultado destacado","en":"Key finding"}|b }}</b><p>{{ l.resultado|b }}</p></div>{% endif %}</div>
+<aside class="side">
+{% if l.metodos %}<h4>{{ {"es":"Métodos","en":"Methods"}|b }}</h4><ul>{% for m in l.metodos %}<li>{{ m|b }}</li>{% endfor %}</ul>{% endif %}
+{% if l.colaboraciones %}<h4>{{ {"es":"Colaboraciones","en":"Collaborators"}|b }}</h4><p class="co">{{ l.colaboraciones|b }}</p>{% endif %}
+{% set kp = l.trabajos|pubs %}{% if kp %}<h4>{{ {"es":"Trabajos clave","en":"Key papers"}|b }}</h4><ol>{% for p in kp %}<li><a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener" lang="en">{{ p.titulo }}</a> <span><i>{{ p.revista }}</i>, {{ p.anio }}</span></li>{% endfor %}</ol>{% endif %}
+</aside></article>
+{% endfor %}</div></section>
+
+<section class="s next dark" id="futuro"><div class="w"><h2>{{ {"es":"Hacia dónde vamos","en":"Where we are heading"}|b }}</h2><p class="intro">{{ futuro.intro|b }}</p>
+<div class="ng">{% for f in futuro.objetivos %}<div><h3>{{ f.titulo|b }}</h3><p>{{ f.texto|b }}</p></div>{% endfor %}</div></div></section>
+
+<section class="s" id="herramientas"><div class="w"><h2>{{ {"es":"Herramientas","en":"Tools"}|b }}</h2><div class="rows">
+{% for t in herramientas %}<div class="row"><div><a class="nm" href="{{ t.enlaces[0].url if t.enlaces else '#' }}" target="_blank" rel="noopener">{{ t.nombre }}</a><span class="where">{{ t.donde|b }}</span></div>
+<div><p>{{ t.descripcion|b }}</p>{% if t.enlaces %}<p class="lk">{% for k in t.enlaces %}<a href="{{ k.url }}" target="_blank" rel="noopener">{{ k.texto|b }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}</div></div>
+{% endfor %}</div></div></section>
+
+<section class="s people" id="integrantes"><div class="w"><h2>{{ {"es":"Integrantes","en":"People"}|b }}</h2><div class="pg">
+{% for m in integrantes %}<article class="pc{% if m.director %} dir{% endif %}">{% if m.foto %}<img class="ph" src="{{ m.foto }}" alt="{{ m.nombre }}">{% else %}<div class="av" aria-hidden="true">{{ m.nombre|ini }}</div>{% endif %}
+<h3>{{ m.nombre }}</h3><p class="r">{{ m.rol|b }}{% if m.desde %} · {{ {"es":"desde","en":"since"}|b }} {{ m.desde }}{% endif %}</p><p>{{ m.tema|b }}</p></article>
+{% endfor %}</div>
+<div class="join"><p>{{ {"es":"¿Te interesa hacer tu tesis de licenciatura o doctorado con nosotros? Escribinos.","en":"Interested in doing your undergraduate or PhD thesis with us? Get in touch."}|b }}</p><a href="mailto:{{ grupo.email }}">{{ grupo.email }}</a></div>
+<div class="alum"><h3>{{ {"es":"Pasaron por el grupo","en":"Former members"}|b }}</h3><div class="ag">{% for m in ex_integrantes %}<div><b>{{ m.nombre }}</b><span>{{ m.rol|b }} · {{ m.periodo }}</span></div>{% endfor %}</div></div></div></section>
+
+<section class="s" id="publicaciones"><div class="w"><h2>{{ {"es":"Publicaciones","en":"Publications"}|b }}</h2><div class="pubs">
+{% for p in publicaciones.publicaciones|sort(attribute="anio", reverse=true) %}<article class="pr" lang="en"><div class="y">{{ p.anio }}</div><div><h3>{{ p.titulo }}</h3><p class="au">{{ p.autores|autores }}</p>
+<p class="jr"><i>{{ p.revista }}</i> {{ p.ref }}{% if p.doi %} · <a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">doi:{{ p.doi }}</a>{% endif %}</p></div></article>
+{% endfor %}</div><p class="more">{{ publicaciones.nota|b }}</p></div></section>
+
+<section class="s news" id="novedades"><div class="w"><h2>{{ {"es":"Novedades","en":"News"}|b }}</h2><div class="nl">
+{% for n in noticias %}<article class="ni"><div><div class="f">{{ n.fecha|fecha }}</div><span class="tp">{{ n.tipo|b }}</span></div><div><h3>{{ n.titulo|b }}</h3>
+<p>{{ n.texto|b }}{% if n.url %} <a class="lk" href="{{ n.url }}" target="_blank" rel="noopener">{{ {"es":"Leer más","en":"Read more"}|b }} →</a>{% endif %}</p></div></article>
+{% endfor %}</div></div></section>
+
+<section class="s" id="medios"><div class="w mc"><div><h2>{{ {"es":"En los medios","en":"In the media"}|b }}</h2><div class="media">
+{% for m in medios %}<article class="mi"><p class="src">{{ m.fuente }}</p><h3>{% if m.url %}<a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.titulo|b }}</a>{% else %}{{ m.titulo|b }}{% endif %}</h3><p>{{ m.texto|b }}</p></article>
+{% endfor %}</div></div>
+<aside class="contact" id="contacto"><h2>{{ {"es":"Contacto","en":"Contact"}|b }}</h2><p style="margin-top:22px">{{ contacto.texto|b }}</p>
+<p class="lb">{{ {"es":"Correo","en":"Email"}|b }}</p><p><a href="mailto:{{ grupo.email }}">{{ grupo.email }}</a></p>
+<p class="lb">{{ contacto.lugar|b }}</p><p>{{ contacto.direccion|b }}</p>
+<a class="btn" href="mailto:{{ grupo.email }}">{{ {"es":"Escribinos","en":"Write to us"}|b }}</a></aside></div></section>
+</main>
+
+<footer><div class="w"><div><b>{{ {"es":"Departamento de Física","en":"Physics Department"}|b }}</b><p>{{ {"es":"Facultad de Ciencias Exactas y Naturales","en":"School of Exact and Natural Sciences"}|b }}</p><p>{{ {"es":"Universidad de Buenos Aires","en":"University of Buenos Aires"}|b }}</p></div>
+<div><b>{{ grupo.nombre|b }}</b><p>{{ {"es":"Área de Física Estadística, Biofísica y Sistemas Complejos","en":"Statistical Physics, Biophysics and Complex Systems area"}|b }}</p><p>INFINA (CONICET-UBA)</p></div>
+<div><b>{{ {"es":"Secciones","en":"Sections"}|b }}</b>{% for id, t in nav %}<p><a href="#{{ id }}">{{ t|b }}</a></p>{% endfor %}</div></div></footer>
+<script>{
+
+function setLang(l){var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l;try{localStorage.setItem('isbl-lang',l)}catch(x){}
+document.querySelectorAll('[data-ph-es]').forEach(function(i){i.placeholder=l==='en'?i.dataset.phEn:i.dataset.phEs});
+document.querySelectorAll('[data-setlang]').forEach(function(btn){btn.setAttribute('aria-pressed',btn.dataset.setlang===l)});
+document.title=l==='en'?document.body.dataset.titleEn:document.body.dataset.titleEs}
+document.querySelectorAll('[data-setlang]').forEach(function(btn){btn.addEventListener('click',function(){setLang(btn.dataset.setlang)})});
+setLang(document.documentElement.getAttribute('data-lang')||'es');
+}</script>
+</body></html>

@@ -1,0 +1,28 @@
+# Sección «En los medios». url es opcional.
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+- fuente: Fundación Instituto Leloir · 2025
+  titulo:
+    es: GENis aportó la identificación clave en una causa de la Provincia de Buenos Aires
+    en: GENis provided the key identification in a Buenos Aires Province case
+  texto:
+    es: Por primera vez, el Banco de Datos Genéticos bonaerense usó el software para resolver un caso. La nota repasa 13 años del proyecto, hoy instalado en 20 provincias.
+    en: For the first time, the Buenos Aires provincial Genetic Data Bank used the software to solve a case. The article reviews 13 years of the project, now installed in 20 provinces.
+  url: ''
+- fuente: Fundación Instituto Leloir · 2020
+  titulo:
+    es: Publican el diseño de GENis, un software para esclarecer delitos
+    en: The design of GENis, software to help solve crimes, is published
+  texto:
+    es: Sobre el artículo en FSI Reports que describe la arquitectura y los algoritmos de este sistema de código abierto.
+    en: On the FSI Reports article describing the architecture and algorithms of this open-source system.
+  url: ''
+- fuente: Fundación Instituto Leloir e IIBIO-UNSAM · 2020
+  titulo:
+    es: 'TDR Targets 6: una herramienta para buscar tratamientos contra enfermedades desatendidas'
+    en: 'TDR Targets 6: a tool to search for treatments for neglected diseases'
+  texto:
+    es: Chagas, malaria y lepra afectan a 1.500 millones de personas. La herramienta orienta la búsqueda de blancos y el reposicionamiento de drogas aprobadas.
+    en: Chagas, malaria and leprosy affect 1.5 billion people. The tool guides the search for targets and the repurposing of approved drugs.
+  url: ''

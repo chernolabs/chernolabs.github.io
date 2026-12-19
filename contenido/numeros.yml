@@ -1,0 +1,24 @@
+# Panel «En números» (sección Sobre el grupo).
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+- valor: '46'
+  etiqueta:
+    es: artículos publicados
+    en: published papers
+- valor: '2.392'
+  etiqueta:
+    es: citas (Google Scholar, feb 2026)
+    en: citations (Google Scholar, Feb 2026)
+- valor: '25'
+  etiqueta:
+    es: índice h
+    en: h-index
+- valor: '8'
+  etiqueta:
+    es: tesis doctorales dirigidas o codirigidas
+    en: PhD theses supervised or co-supervised
+- valor: '15'
+  etiqueta:
+    es: tesis de licenciatura dirigidas
+    en: undergraduate theses supervised

@@ -1,0 +1,41 @@
+# Integrantes actuales. «foto» es opcional: poné la imagen en la carpeta fotos/ y escribí, p. ej., fotos/nombre.jpg.
+# Para pasar a alguien a ex integrantes, movelo a ex-integrantes.yml.
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+- nombre: Ariel Chernomoretz
+  director: true
+  foto: ''
+  rol:
+    es: Director · Investigador Principal CONICET
+    en: Head · CONICET Principal Investigator
+  tema:
+    es: Doctor en Física (UBA). Profesor Asociado del DF y jefe del laboratorio en la Fundación Instituto Leloir. Sistemas complejos y redes biológicas.
+    en: PhD in Physics (UBA). Associate Professor at DF and lab head at the Leloir Institute. Complex systems and biological networks.
+- nombre: Ariel Berardino
+  rol:
+    es: Doctorando en Física · CONICET
+    en: PhD student in Physics · CONICET
+  desde: '2020'
+  tema:
+    es: Paisajes transcripcionales de célula única, reducción de dimensionalidad e inferencia en redes.
+    en: Single-cell transcriptional landscapes, dimensionality reduction and network inference.
+  foto: ''
+- nombre: Gonzalo Giordano
+  rol:
+    es: Doctorando en Física · CONICET
+    en: PhD student in Physics · CONICET
+  desde: '2024'
+  tema:
+    es: Grafos de conocimiento y algoritmos de ranking para reposicionamiento de fármacos.
+    en: Knowledge graphs and ranking algorithms for drug repurposing.
+  foto: ''
+- nombre: Nicolás Yanovsky
+  rol:
+    es: Doctorando en Ciencia de Datos · CONICET
+    en: PhD student in Data Science · CONICET
+  desde: '2025'
+  tema:
+    es: Priorización y modelado predictivo en redes biomédicas.
+    en: Prioritisation and predictive modelling in biomedical networks.
+  foto: ''

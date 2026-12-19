@@ -1,0 +1,13 @@
+# Panel de contacto. El email se toma de grupo.yml.
+# Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
+# Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+
+texto:
+  es: Si te interesa hacer tu tesis de licenciatura o doctorado con nosotros, escribinos contándonos qué estudiás.
+  en: If you want to do your undergraduate or PhD thesis with us, write and tell us what you study.
+lugar:
+  es: Departamento de Física
+  en: Physics Department
+direccion:
+  es: Pabellón 1, Ciudad Universitaria, CABA
+  en: Pabellón 1, Ciudad Universitaria, Buenos Aires
