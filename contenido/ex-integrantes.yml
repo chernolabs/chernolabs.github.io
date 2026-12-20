@@ -2,6 +2,11 @@
 # Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
 # Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
 
+- nombre: Ariel Berardino
+  rol:
+    es: Doctorado en Física
+    en: PhD in Physics
+  periodo: 2020–2026
 - nombre: Maximiliano Beckel
   rol:
     es: Posdoc ANPCyT; doctorado en Biología
