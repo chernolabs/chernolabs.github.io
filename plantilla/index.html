@@ -29,14 +29,13 @@
 <p>{{ grupo.intro|b }}</p><p>{{ grupo.enfoque|b }}</p>
 <p style="margin-top:28px;color:var(--t1);font-weight:500">{{ {"es":"Algunas preguntas que nos hacemos:","en":"Some questions we ask:"}|b }}</p>
 <ul>{% for q in grupo.preguntas %}<li>{{ q|b }}</li>{% endfor %}</ul>
-<p class="affil">{% for a in grupo.afiliaciones %}{{ a|b }}{% if not loop.last %} · {% endif %}{% endfor %}</p></div></div></section>
+<p class="affil">{% for a in grupo.afiliaciones %}{{ a|b }}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
+<aside class="panel nside" aria-labelledby="ult-nov"><h3 id="ult-nov">{{ {"es":"Últimas novedades","en":"Latest news"}|b }}</h3>
+{% for n in noticias[:3] %}<article><p class="meta">{{ n.fecha|fecha }} · {{ n.tipo|b }}</p><h4>{% if n.url %}<a href="{{ n.url }}" target="_blank" rel="noopener">{{ n.titulo|b }}</a>{% else %}{{ n.titulo|b }}{% endif %}</h4><p>{{ n.texto|b }}</p></article>
+{% endfor %}<a class="all" href="#novedades">{{ {"es":"Todas las novedades","en":"All news"}|b }} →</a></aside></div></section>
 
 <section class="s alt" data-page="inicio"><div class="w"><div class="head"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2><a href="#lineas">{{ {"es":"Ver todas","en":"See all"}|b }} →</a></div>
 <div class="cards">{% for l in lineas.lineas %}<article class="card"><h3>{{ l.titulo|b }}</h3><p>{{ (l.resumen or l.presentacion)|b }}</p><a class="more" href="#linea-{{ loop.index }}">{{ {"es":"Más","en":"More"}|b }} →</a></article>
-{% endfor %}</div></div></section>
-
-<section class="s" data-page="inicio"><div class="w"><div class="head"><h2>{{ {"es":"Novedades","en":"News"}|b }}</h2><a href="#novedades">{{ {"es":"Todas las novedades","en":"All news"}|b }} →</a></div>
-<div class="cards c3">{% for n in noticias[:3] %}<article class="card"><p class="meta">{{ n.fecha|fecha }} · {{ n.tipo|b }}</p><h3>{{ n.titulo|b }}</h3><p>{{ n.texto|b }}</p>{% if n.url %}<a class="more" href="{{ n.url }}" target="_blank" rel="noopener">{{ {"es":"Leer más","en":"Read more"}|b }} →</a>{% endif %}</article>
 {% endfor %}</div></div></section>
 
 <section class="s lines" id="lineas" data-page="lineas"><div class="w"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2>
