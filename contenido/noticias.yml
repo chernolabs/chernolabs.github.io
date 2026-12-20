@@ -1,8 +1,82 @@
 # Novedades. Se muestran en el orden del archivo: agregá las nuevas ARRIBA.
 # fecha: "AAAA-MM" (se muestra «mar 2027») o solo "AAAA". url es opcional.
+# tipo: por ejemplo Publicación, Preprint, Congreso, Equipo, Software, Transferencia.
 # Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
 # Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
 
+- fecha: 2026-12
+  tipo:
+    es: Equipo
+    en: Team
+  titulo:
+    es: Ezequiel Gonzalez Grenat presentó su tesis de licenciatura en Ciencia de Datos
+    en: Ezequiel Gonzalez Grenat presented an undergraduate thesis in Data Science
+  texto:
+    es: En «Sistemas de uso y recupero de información almacenados en grafos de conocimiento biomédico para grandes modelos de lenguaje» propuso un GraphRAG inducido por la pregunta. Para cada consulta, el sistema selecciona un subgrafo de un grafo de conocimiento de genes, enfermedades y drogas, detecta sus comunidades y las resume para responder. Se evaluó con preguntas de BioASQ.
+    en: 'The thesis, "Systems for using and retrieving information stored in biomedical knowledge graphs for large language models", proposes a question-induced GraphRAG. For each query, the system selects a subgraph of a knowledge graph of genes, diseases and drugs, detects its communities and summarises them to answer. It was evaluated on BioASQ questions.'
+  url: ''
+- fecha: 2026-11
+  tipo:
+    es: Congreso
+    en: Conference
+  titulo:
+    es: Mención especial en el XV Congreso Argentino de Bioinformática y Biología Computacional
+    en: Special mention at the XV Congress of the Argentine Association for Bioinformatics and Computational Biology
+  texto:
+    es: El laboratorio participó del congreso, en Buenos Aires, con tres trabajos. La presentación oral de Nicolás Yanovsky recibió una mención especial.
+    en: The lab took part in the congress, held in Buenos Aires, with three contributions. Nicolás Yanovsky's oral presentation received a special mention.
+  url: ''
+- fecha: 2026-10
+  tipo:
+    es: Congreso
+    en: Conference
+  titulo:
+    es: Trabajo aceptado en NeurIPS 2026
+    en: Paper accepted at NeurIPS 2026
+  texto:
+    es: '«When perturbation queries fail: static gene and protein embeddings outperform simulated scFM perturbation responses», liderado por Nicolás Yanovsky. En dos pantallas CRISPRi Perturb-seq (HepG2 y Jurkat) mostramos que las respuestas a perturbaciones simuladas con modelos fundacionales de célula única (scGPT, scPRINT, TranscriptFormer) predicen el efecto medido de silenciar un gen peor que los embeddings estáticos de genes de esos mismos modelos o que los embeddings de proteínas ESM2.'
+    en: '"When perturbation queries fail: static gene and protein embeddings outperform simulated scFM perturbation responses", led by Nicolás Yanovsky. On two CRISPRi Perturb-seq screens (HepG2 and Jurkat) we showed that perturbation responses simulated with single-cell foundation models (scGPT, scPRINT, TranscriptFormer) predict the measured effect of knocking down a gene worse than those models'' static gene embeddings or ESM2 protein embeddings.'
+  url: ''
+- fecha: 2026-10
+  tipo: Preprint
+  titulo:
+    es: La organización en red de los sitios de unión de proteínas, en bioRxiv
+    en: Network organization of protein binding-site landscapes, on bioRxiv
+  texto:
+    es: G. Giordano y A. Chernomoretz representaron 121.673 sitios de unión con embeddings del modelo de lenguaje de proteínas ProtT5 y construyeron una red de vecinos mutuos. Sus comunidades revelan paisajes heterogéneos dentro de las clasificaciones de proteínas y similitudes locales entre proteínas lejanas, una base para estudiar selectividad, reactividad cruzada y reposicionamiento de fármacos.
+    en: G. Giordano and A. Chernomoretz represented 121,673 binding sites with ProtT5 protein language model embeddings and built a mutual nearest-neighbour network. Its communities reveal heterogeneous landscapes within protein classifications and local similarities between distant proteins, a basis for studying selectivity, cross-reactivity and drug repurposing.
+  url: https://www.biorxiv.org/content/10.64898/2026.10.17.759831v1
+- fecha: 2026-09
+  tipo:
+    es: Equipo
+    en: Team
+  titulo:
+    es: Ariel Berardino defendió su tesis doctoral en Física
+    en: 'PhD thesis defence: Ariel Berardino'
+  texto:
+    es: En el Departamento de Física (FCEN-UBA) presentó «Análisis de paisajes transcripcionales de célula única para el estudio de procesos de desarrollo y diferenciación celular». La tesis incluye la herramienta scX, resuelve nueve poblaciones y cuatro estados cuasi-estacionarios en la neurogénesis adulta del hipocampo, muestra que el apagado de Sox4 y Sox11 es un requisito de la maduración neuronal y compara los programas neurogénicos de ratón, humano, cerdo y macaco.
+    en: 'At the Physics Department (FCEN-UBA), Ariel Berardino defended the thesis "Single-cell transcriptional landscape analysis to study developmental and cell differentiation processes". It introduces the scX tool, resolves nine populations and four quasi-stationary states in adult hippocampal neurogenesis, shows that shutting down Sox4 and Sox11 is required for neuronal maturation, and compares neurogenic programs across mouse, human, pig and macaque.'
+  url: ''
+- fecha: 2026-04
+  tipo: Preprint
+  titulo:
+    es: El envejecimiento acumula neuroblastos en el hipocampo, y correr lo revierte
+    en: Ageing makes neuroblasts accumulate in the hippocampus, and running reverses it
+  texto:
+    es: Junto a los grupos de A. Schinder y P. Arlotta combinamos trazado de linaje y snRNA-seq de neuronas nacidas en el hipocampo adulto de ratones envejecidos. La edad genera un cuello de botella en el estadio de neuroblasto postmitótico; el ejercicio voluntario reduce la apoptosis en ese estadio y permite retomar la maduración. Preprint en bioRxiv.
+    en: With the groups of A. Schinder and P. Arlotta we combined lineage tracing and snRNA-seq of adult-born neurons in the ageing mouse hippocampus. Age creates a bottleneck at the postmitotic neuroblast stage; voluntary running reduces apoptosis at that stage and lets maturation resume. Preprint on bioRxiv.
+  url: https://www.biorxiv.org/content/10.64898/2026.04.23.717949v2
+- fecha: 2026-04
+  tipo:
+    es: Congreso
+    en: Conference
+  titulo:
+    es: Frontiers in Bioscience 5, Buenos Aires
+    en: Frontiers in Bioscience 5, Buenos Aires
+  texto:
+    es: 'En el simposio del IBioBA y la Sociedad Max Planck, Ariel Berardino presentó «Deep functional alignment of mammalian single-nucleus transcriptomes to identify genetic drivers of adult hippocampal neurogenesis»: una integración de datos del giro dentado de ratón, cerdo, macaco y humano que no depende de la ortología estricta, basada en SATURN y embeddings de proteínas ESM-C. Un clasificador entrenado con datos de ratón identifica neuronas inmaduras en todas las especies.'
+    en: 'At the IBioBA–Max Planck Society symposium, Ariel Berardino presented "Deep functional alignment of mammalian single-nucleus transcriptomes to identify genetic drivers of adult hippocampal neurogenesis": an integration of dentate gyrus data from mouse, pig, macaque and human that does not rely on strict orthology, based on SATURN and ESM-C protein embeddings. A classifier trained on mouse data identifies immature neurons in every species.'
+  url: ''
 - fecha: 2025-10
   tipo:
     es: Publicación
@@ -36,16 +110,16 @@
     es: En New Phytologist mostramos que la pérdida de PRMT5 amplifica las diferencias de splicing y de fenotipo entre accesiones de Arabidopsis con polimorfismos en sitios donores.
     en: In New Phytologist we showed that loss of PRMT5 amplifies splicing and phenotypic differences between Arabidopsis accessions carrying donor-site polymorphisms.
   url: https://doi.org/10.1111/nph.70293
-- fecha: '2025'
+- fecha: 2025-07
   tipo:
     es: Congreso
     en: Conference
   titulo:
-    es: Charla en LANet 2025, Punta del Este
-    en: Talk at LANet 2025, Punta del Este
+    es: Trabajos en LANet 2025, Punta del Este
+    en: Contributions at LANet 2025, Punta del Este
   texto:
-    es: Presentamos el uso de embeddings de proteínas y teoría de redes para el reposicionamiento de fármacos en la 4ª Conferencia Latinoamericana de Redes Complejas.
-    en: We presented protein embeddings and network theory for drug repurposing at the 4th Latin American Conference on Complex Networks.
+    es: En la 4ª Conferencia Latinoamericana de Redes Complejas presentamos el uso de embeddings de proteínas y teoría de redes para el reposicionamiento de fármacos, y un trabajo sobre redes convolucionales en grafos informadas por la estructura para predecir interacciones droga-blanco. Sobre una red quimiogenómica de dos capas, drogas y proteínas, mostramos que sumar la similitud estructural dentro de cada capa puede mejorar la predicción.
+    en: At the 4th Latin American Conference on Complex Networks we presented protein embeddings and network theory for drug repurposing, and a contribution on structurally informed graph convolutional networks for predicting drug-target interactions. On a two-layer chemogenomic network of drugs and proteins, we showed that adding structural similarity within each layer can improve prediction.
   url: ''
 - fecha: '2025'
   tipo:

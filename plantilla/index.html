@@ -29,8 +29,7 @@
 <p>{{ grupo.intro|b }}</p><p>{{ grupo.enfoque|b }}</p>
 <p style="margin-top:28px;color:var(--t1);font-weight:500">{{ {"es":"Algunas preguntas que nos hacemos:","en":"Some questions we ask:"}|b }}</p>
 <ul>{% for q in grupo.preguntas %}<li>{{ q|b }}</li>{% endfor %}</ul>
-<p class="affil">{% for a in grupo.afiliaciones %}{{ a|b }}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
-<aside class="panel" aria-label="Datos"><h3>{{ {"es":"En números","en":"In numbers"}|b }}</h3>{% for n in numeros %}<div><b>{{ n.valor }}</b><span>{{ n.etiqueta|b }}</span></div>{% endfor %}</aside></div></section>
+<p class="affil">{% for a in grupo.afiliaciones %}{{ a|b }}{% if not loop.last %} · {% endif %}{% endfor %}</p></div></div></section>
 
 <section class="s alt" data-page="inicio"><div class="w"><div class="head"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2><a href="#lineas">{{ {"es":"Ver todas","en":"See all"}|b }} →</a></div>
 <div class="cards">{% for l in lineas.lineas %}<article class="card"><h3>{{ l.titulo|b }}</h3><p>{{ (l.resumen or l.presentacion)|b }}</p><a class="more" href="#linea-{{ loop.index }}">{{ {"es":"Más","en":"More"}|b }} →</a></article>

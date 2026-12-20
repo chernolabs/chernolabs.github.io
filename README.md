@@ -15,7 +15,7 @@ aparece una cruz roja con el archivo, la entrada y el campo a corregir.
 | Archivo | Sección |
 |---|---|
 | `grupo.yml` | Nombre, email, textos de la portada y de «Sobre el grupo» |
-| `numeros.yml` | Panel «En números» |
+| `numeros.yml` | Panel «En números» (por ahora no se muestra en el sitio) |
 | `lineas.yml` | Líneas de investigación (y sus tarjetas en la portada) |
 | `futuro.yml` | Hacia dónde vamos |
 | `herramientas.yml` | Herramientas |
