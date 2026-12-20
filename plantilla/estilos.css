@@ -55,7 +55,8 @@ header.sub nav a:hover,header.sub nav a[aria-current=page]{color:var(--teal);bor
 
 
 .lines{background:var(--alt)}
-.lines .intro{color:var(--t2);max-width:68ch;margin:24px 0 16px}
+#lineas .intro{color:var(--t2);max-width:68ch;margin:24px 0 16px}
+.lines .rl:first-child{padding-top:0}
 .rl{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;padding:48px 0;border-bottom:1px solid var(--line);scroll-margin-top:64px}
 .rl:last-child{border-bottom:0;padding-bottom:0}
 .rl h3{color:var(--t1);font-size:28px;line-height:34px;margin-bottom:14px}
@@ -148,7 +149,7 @@ footer b{display:block;color:#fff;font:700 19px 'Roboto Condensed';margin-bottom
 .card .meta{color:var(--teal);font-weight:500;font-size:14px;line-height:20px}
 .card a.more{margin-top:auto;padding-top:6px;font-weight:500;text-decoration:none}.card a.more:hover{text-decoration:underline}
 #contacto .contact{max-width:560px}
-.cards.resumen{margin:36px 0 16px}
+.cards.resumen{margin-top:36px}
 @media(max-width:1000px){.cards,.cards.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cards,.cards.c3{grid-template-columns:1fr}}
 
