@@ -138,7 +138,7 @@ footer b{display:block;color:#fff;font:700 19px 'Roboto Condensed';margin-bottom
 #aviso code{background:#ffffff26;padding:1px 6px}
 
 
-/* Portada: tarjetas de líneas y últimas novedades */
+/* Tarjetas (resumen de las líneas al principio de Investigación) */
 .alt{background:var(--alt)}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 24px;flex-wrap:wrap;margin-bottom:36px}
 .head a{font-weight:500;white-space:nowrap}
@@ -148,6 +148,7 @@ footer b{display:block;color:#fff;font:700 19px 'Roboto Condensed';margin-bottom
 .card .meta{color:var(--teal);font-weight:500;font-size:14px;line-height:20px}
 .card a.more{margin-top:auto;padding-top:6px;font-weight:500;text-decoration:none}.card a.more:hover{text-decoration:underline}
 #contacto .contact{max-width:560px}
+.cards.resumen{margin:36px 0 16px}
 @media(max-width:1000px){.cards,.cards.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cards,.cards.c3{grid-template-columns:1fr}}
 

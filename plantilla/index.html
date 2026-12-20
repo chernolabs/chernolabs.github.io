@@ -34,12 +34,10 @@
 {% for n in noticias[:3] %}<article><p class="meta">{{ n.fecha|fecha }} · {{ n.tipo|b }}</p><h4>{% if n.url %}<a href="{{ n.url }}" target="_blank" rel="noopener">{{ n.titulo|b }}</a>{% else %}{{ n.titulo|b }}{% endif %}</h4><p>{{ n.texto|b }}</p></article>
 {% endfor %}<a class="all" href="#novedades">{{ {"es":"Todas las novedades","en":"All news"}|b }} →</a></aside></div></section>
 
-<section class="s alt" data-page="inicio"><div class="w"><div class="head"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2><a href="#lineas">{{ {"es":"Ver todas","en":"See all"}|b }} →</a></div>
-<div class="cards">{% for l in lineas.lineas %}<article class="card"><h3>{{ l.titulo|b }}</h3><p>{{ (l.resumen or l.presentacion)|b }}</p><a class="more" href="#linea-{{ loop.index }}">{{ {"es":"Más","en":"More"}|b }} →</a></article>
-{% endfor %}</div></div></section>
-
 <section class="s lines" id="lineas" data-page="lineas"><div class="w"><h2>{{ {"es":"Líneas de investigación","en":"Research lines"}|b }}</h2>
 <p class="intro">{{ lineas.intro|b }}</p>
+<div class="cards resumen">{% for l in lineas.lineas %}<article class="card"><h3>{{ l.titulo|b }}</h3><p>{{ (l.resumen or l.presentacion)|b }}</p><a class="more" href="#linea-{{ loop.index }}">{{ {"es":"Más","en":"More"}|b }} ↓</a></article>
+{% endfor %}</div>
 {% for l in lineas.lineas %}<article class="rl" id="linea-{{ loop.index }}"><div><h3>{{ l.titulo|b }}</h3><p class="lead">{{ l.presentacion|b }}</p>
 {% if l.resultado %}<div class="res"><b>{{ {"es":"Resultado destacado","en":"Key finding"}|b }}</b><p>{{ l.resultado|b }}</p></div>{% endif %}</div>
 <aside class="side">
