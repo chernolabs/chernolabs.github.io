@@ -3,8 +3,8 @@
 # Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
 
 texto:
-  es: Si te interesa hacer tu tesis de licenciatura o doctorado con nosotros, escribinos contándonos qué estudiás.
-  en: If you want to do your undergraduate or PhD thesis with us, write and tell us what you study.
+  es: Si te interesa hacer tu tesis de licenciatura o doctorado con nosotros, escribinos.
+  en: If you are interested in doing your undergraduate or PhD thesis with us, write to us.
 lugar:
   es: Departamento de Física
   en: Physics Department
