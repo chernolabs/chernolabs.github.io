@@ -4,7 +4,7 @@
 Uso:  pip install -r requirements.txt  &&  python build.py
 Después abrí _site/index.html en el navegador.
 """
-import re, shutil, sys
+import hashlib, re, shutil, sys
 from pathlib import Path
 
 import yaml
@@ -111,7 +111,9 @@ def main():
     env = Environment(loader=FileSystemLoader(RAIZ / "plantilla"), autoescape=True)
     env.filters.update(b=bilingue, es=es, en=en, ini=iniciales, autores=autores, fecha=fecha,
                        pubs=lambda dois: [por_doi[str(x).lower()] for x in (dois or []) if str(x).lower() in por_doi])
-    html = env.get_template("index.html").render(NAV=NAV, **d)
+    # La versión de la hoja de estilos cambia cuando cambia su contenido: así el navegador no usa una copia vieja.
+    css_v = hashlib.sha1((RAIZ / "plantilla" / "estilos.css").read_bytes()).hexdigest()[:8]
+    html = env.get_template("index.html").render(NAV=NAV, CSS_V=css_v, **d)
 
     if SALIDA.exists():
         shutil.rmtree(SALIDA)

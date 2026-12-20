@@ -9,7 +9,7 @@
 <script>(function(){var l='es';try{l=localStorage.getItem('isbl-lang')||((navigator.language||'es').slice(0,2)==='es'?'es':'en')}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Fira+Sans:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v={{ CSS_V }}">
 </head>
 <body data-title-es="Grupo de {{ grupo.nombre|es }} · DF-UBA" data-title-en="{{ grupo.nombre|en }} Group · DF-UBA">
 {%- set nav = NAV %}
