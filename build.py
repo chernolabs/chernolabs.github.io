@@ -13,9 +13,9 @@ from markupsafe import Markup, escape
 
 RAIZ = Path(__file__).parent
 SALIDA = RAIZ / "_site"
-NAV = [("inicio", {"es": "Inicio", "en": "Home"}), ("lineas", {"es": "Líneas", "en": "Research"}),
-       ("herramientas", {"es": "Herramientas", "en": "Tools"}), ("integrantes", {"es": "Integrantes", "en": "People"}),
-       ("publicaciones", {"es": "Publicaciones", "en": "Publications"}), ("novedades", {"es": "Novedades", "en": "News"}),
+NAV = [("inicio", {"es": "Inicio", "en": "Home"}), ("novedades", {"es": "Novedades", "en": "News"}),
+       ("lineas", {"es": "Investigación", "en": "Research"}), ("integrantes", {"es": "Integrantes", "en": "People"}),
+       ("publicaciones", {"es": "Publicaciones", "en": "Publications"}), ("herramientas", {"es": "Herramientas", "en": "Tools"}),
        ("contacto", {"es": "Contacto", "en": "Contact"})]
 MESES = {"es": "ene feb mar abr may jun jul ago sep oct nov dic".split(), "en": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()}
 
