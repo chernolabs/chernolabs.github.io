@@ -5,8 +5,8 @@
 # Si el trabajo no tiene DOI (p. ej. actas en OpenReview), poné su enlace en «url».
 
 nota:
-  es: Selección de los últimos diez años. En total, 46 artículos.
-  en: Selection from the last ten years. 46 papers in total.
+  es: Selección de los últimos diez años. En total, 48 artículos.
+  en: Selection from the last ten years. 48 papers in total.
 publicaciones:
   - anio: 2026
     titulo: 'When perturbation queries fail: static gene and protein embeddings outperform simulated scFM perturbation responses'
