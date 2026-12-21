@@ -11,9 +11,6 @@ email: ariel@df.uba.ar
 heroTexto:
   es: 'Usamos física estadística, redes complejas y aprendizaje automático para entender cómo las interacciones entre moléculas dan lugar a funciones biológicas: desde la maduración de neuronas hasta el reposicionamiento de fármacos.'
   en: 'We use statistical physics, complex networks and machine learning to understand how interactions between molecules give rise to biological function: from neuron maturation to drug repurposing.'
-heroDirige:
-  es: Dirige Ariel Chernomoretz, investigador del CONICET (INFINA) y profesor del Departamento de Física.
-  en: Led by Ariel Chernomoretz, CONICET researcher (INFINA) and professor at the Physics Department.
 intro:
   es: Usamos el conocimiento del entramado de relaciones que ocurre a escala microscópica para entender comportamientos que se despliegan a escalas espacio-temporales mayores, como la emergencia de fenotipos complejos o de funciones biológicas de alto nivel. Combinamos minería de datos, integración de datos heterogéneos, reducción de dimensionalidad, teoría de redes complejas, mecánica estadística y aprendizaje profundo.
   en: We use knowledge of the web of interactions at the microscopic scale to understand behaviours that unfold at larger spatial and temporal scales, such as the emergence of complex phenotypes or high-level biological function. We combine data mining, heterogeneous data integration, dimensionality reduction, complex network theory, statistical mechanics and deep learning.

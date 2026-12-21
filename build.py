@@ -64,7 +64,7 @@ def main():
     if errores:
         fin()
     g = d["grupo"]
-    for c in ["nombre", "email", "heroTexto", "heroDirige", "intro", "autorPrincipal"]:
+    for c in ["nombre", "email", "heroTexto", "intro", "autorPrincipal"]:
         if not g.get(c):
             errores.append(f"contenido/grupo.yml: falta «{c}».")
     pedir(d["lineas"]["lineas"], "lineas.yml", ["titulo", "presentacion"])
