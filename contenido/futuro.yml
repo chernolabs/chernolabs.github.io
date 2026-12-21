@@ -19,11 +19,11 @@ objetivos:
       es: Sitios de unión predichos con AlphaFold y embeddings de proteínas para priorizar blancos a escala de proteoma.
       en: AlphaFold-predicted binding pockets and protein embeddings to prioritise targets at proteome scale.
   - titulo:
-      es: Modelos interpretables de programas transcripcionales
-      en: Interpretable models of transcriptional programs
+      es: Interpretabilidad de modelos fundacionales de célula única
+      en: Interpretability of single-cell foundation models
     texto:
-      es: Autoencoders ralos para interpretar modelos fundacionales de célula única, aplicados a la maduración neuronal.
-      en: Sparse autoencoders to interpret single-cell foundation models, applied to neuronal maturation.
+      es: Métodos de interpretabilidad para modelos fundacionales de célula única, aplicados al desarrollo y la identidad celular y al análisis y la generación de perturbaciones celulares.
+      en: Interpretability methods for single-cell foundation models, applied to cell development and identity and to the analysis and generation of cellular perturbations.
   - titulo:
       es: IA agéntica en investigación biomédica
       en: Agentic AI for biomedical research
