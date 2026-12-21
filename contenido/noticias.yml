@@ -77,6 +77,17 @@
     es: 'En el simposio del IBioBA y la Sociedad Max Planck, Ariel Berardino presentó «Deep functional alignment of mammalian single-nucleus transcriptomes to identify genetic drivers of adult hippocampal neurogenesis»: una integración de datos del giro dentado de ratón, cerdo, macaco y humano que no depende de la ortología estricta, basada en SATURN y embeddings de proteínas ESM-C. Un clasificador entrenado con datos de ratón identifica neuronas inmaduras en todas las especies.'
     en: 'At the IBioBA–Max Planck Society symposium, Ariel Berardino presented "Deep functional alignment of mammalian single-nucleus transcriptomes to identify genetic drivers of adult hippocampal neurogenesis": an integration of dentate gyrus data from mouse, pig, macaque and human that does not rely on strict orthology, based on SATURN and ESM-C protein embeddings. A classifier trained on mouse data identifies immature neurons in every species.'
   url: ''
+- fecha: 2026-03
+  tipo:
+    es: Congreso
+    en: Conference
+  titulo:
+    es: Trabajo en el workshop Machine Learning for Genomics Explorations de ICLR 2026
+    en: Paper at the Machine Learning for Genomics Explorations workshop at ICLR 2026
+  texto:
+    es: '«Dissecting and steering cell identity in a single-cell foundation model using sparse autoencoders», de Nicolás Yanovsky y Ariel Chernomoretz. Entrenamos autoencoders ralos (SAEs) sobre las activaciones de AIDO.Cell, un modelo fundacional de célula única, y obtuvimos rasgos interpretables: cerca del 64 % tiene anotaciones significativas de Gene Ontology, contra el 34 % de las activaciones originales. Amplificar o suprimir esos rasgos permite dirigir la identidad celular, por ejemplo llevar linfocitos T CD4+ hacia un fenotipo CD8+.'
+    en: '"Dissecting and steering cell identity in a single-cell foundation model using sparse autoencoders", by Nicolás Yanovsky and Ariel Chernomoretz. We trained sparse autoencoders (SAEs) on the activations of AIDO.Cell, a single-cell foundation model, and obtained interpretable features: about 64% have significant Gene Ontology annotations, versus 34% of the raw activations. Amplifying or suppressing these features steers cell identity, for example driving CD4+ T cells towards a CD8+ phenotype.'
+  url: ''
 - fecha: 2025-10
   tipo:
     es: Publicación
