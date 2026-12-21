@@ -77,11 +77,12 @@ def main():
     pedir(d["medios"], "medios.yml", ["fuente", "titulo"])
 
     pubs = d["publicaciones"]["publicaciones"] or []
-    por_doi = {str(p.get("doi", "")).lower(): p for p in pubs if isinstance(p, dict)}
+    # Un trabajo se identifica por su DOI o, si no tiene (p. ej. actas en OpenReview), por su url.
+    por_doi = {str(p.get(k)).lower(): p for p in pubs if isinstance(p, dict) for k in ("doi", "url") if p.get(k)}
     for l in d["lineas"]["lineas"] or []:
         for doi in l.get("trabajos") or []:
             if str(doi).lower() not in por_doi:
-                errores.append(f"contenido/lineas.yml ({es(l.get('titulo'))[:40]}): el DOI {doi} no está en publicaciones.yml.")
+                errores.append(f"contenido/lineas.yml ({es(l.get('titulo'))[:40]}): el DOI o url {doi} no está en publicaciones.yml.")
     for m in d["integrantes"] or []:
         if m.get("foto") and not (RAIZ / m["foto"]).exists():
             errores.append(f"contenido/integrantes.yml ({m.get('nombre')}): no encuentro la foto {m['foto']}.")

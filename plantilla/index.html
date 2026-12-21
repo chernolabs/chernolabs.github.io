@@ -45,7 +45,7 @@
 <aside class="side">
 {% if l.metodos %}<h4>{{ {"es":"Métodos","en":"Methods"}|b }}</h4><ul>{% for m in l.metodos %}<li>{{ m|b }}</li>{% endfor %}</ul>{% endif %}
 {% if l.colaboraciones %}<h4>{{ {"es":"Colaboraciones","en":"Collaborators"}|b }}</h4><p class="co">{{ l.colaboraciones|b }}</p>{% endif %}
-{% set kp = l.trabajos|pubs %}{% if kp %}<h4>{{ {"es":"Trabajos clave","en":"Key papers"}|b }}</h4><ol>{% for p in kp %}<li><a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener" lang="en">{{ p.titulo }}</a> <span><i>{{ p.revista }}</i>, {{ p.anio }}</span></li>{% endfor %}</ol>{% endif %}
+{% set kp = l.trabajos|pubs %}{% if kp %}<h4>{{ {"es":"Trabajos clave","en":"Key papers"}|b }}</h4><ol>{% for p in kp %}<li><a href="{{ 'https://doi.org/' ~ p.doi if p.doi else p.url }}" target="_blank" rel="noopener" lang="en">{{ p.titulo }}</a> <span><i>{{ p.revista }}</i>, {{ p.anio }}</span></li>{% endfor %}</ol>{% endif %}
 </aside></article>
 {% endfor %}</div></section>
 
@@ -66,7 +66,7 @@
 
 <section class="s" id="publicaciones" data-page="publicaciones"><div class="w"><h2>{{ {"es":"Publicaciones","en":"Publications"}|b }}</h2><div class="pubs">
 {% for p in publicaciones.publicaciones|sort(attribute="anio", reverse=true) %}<article class="pr" lang="en"><div class="y">{{ p.anio }}</div><div><h3>{{ p.titulo }}</h3><p class="au">{{ p.autores|autores }}</p>
-<p class="jr"><i>{{ p.revista }}</i> {{ p.ref }}{% if p.doi %} · <a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">doi:{{ p.doi }}</a>{% endif %}</p></div></article>
+<p class="jr"><i>{{ p.revista }}</i> {{ p.ref }}{% if p.doi %} · <a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">doi:{{ p.doi }}</a>{% elif p.url %} · <a href="{{ p.url }}" target="_blank" rel="noopener">OpenReview</a>{% endif %}</p></div></article>
 {% endfor %}</div><p class="more">{{ publicaciones.nota|b }}</p></div></section>
 
 <section class="s news" id="novedades" data-page="novedades"><div class="w"><h2>{{ {"es":"Novedades","en":"News"}|b }}</h2><div class="nl">

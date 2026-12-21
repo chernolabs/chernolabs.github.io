@@ -2,11 +2,22 @@
 # Para cambiar la nota al pie de la lista, editá «nota».
 # Textos en dos idiomas:  campo: {es: ..., en: ...}  o en dos líneas con «es:» y «en:».
 # Si un texto es igual en ambos idiomas, alcanza con  campo: Texto
+# Si el trabajo no tiene DOI (p. ej. actas en OpenReview), poné su enlace en «url».
 
 nota:
   es: Selección de los últimos diez años. En total, 46 artículos.
   en: Selection from the last ten years. 46 papers in total.
 publicaciones:
+  - anio: 2026
+    titulo: 'When perturbation queries fail: static gene and protein embeddings outperform simulated scFM perturbation responses'
+    autores: Yanovsky N, Chernomoretz A
+    revista: NeurIPS 2026 Workshop AI4DD
+    url: https://openreview.net/forum?id=S7lkqawejN
+  - anio: 2026
+    titulo: Dissecting and steering cell identity in a single-cell foundation model using sparse autoencoders
+    autores: Yanovsky N, Chernomoretz A
+    revista: ICLR 2026 Workshop on Machine Learning for Genomics Explorations
+    url: https://openreview.net/forum?id=6B3zp01ubG
   - anio: 2025
     titulo: Arabidopsis PRMT5 buffers pre-mRNA splicing and development against genetic variation in donor splice sites
     autores: Beckel MS, San Martín A, Sánchez SE, Seymour DK, de Leone MJ, Careno DA, Mora-García S, Weigel D, Yanovsky MJ, Chernomoretz A

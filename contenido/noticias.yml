@@ -31,8 +31,8 @@
     es: Congreso
     en: Conference
   titulo:
-    es: Trabajo aceptado en NeurIPS 2026
-    en: Paper accepted at NeurIPS 2026
+    es: Trabajo aceptado en el workshop AI4DD de NeurIPS 2026
+    en: Paper accepted at the AI4DD workshop at NeurIPS 2026
   texto:
     es: '«When perturbation queries fail: static gene and protein embeddings outperform simulated scFM perturbation responses», liderado por Nicolás Yanovsky. En dos pantallas CRISPRi Perturb-seq (HepG2 y Jurkat) mostramos que las respuestas a perturbaciones simuladas con modelos fundacionales de célula única (scGPT, scPRINT, TranscriptFormer) predicen el efecto medido de silenciar un gen peor que los embeddings estáticos de genes de esos mismos modelos o que los embeddings de proteínas ESM2.'
     en: '"When perturbation queries fail: static gene and protein embeddings outperform simulated scFM perturbation responses", led by Nicolás Yanovsky. On two CRISPRi Perturb-seq screens (HepG2 and Jurkat) we showed that perturbation responses simulated with single-cell foundation models (scGPT, scPRINT, TranscriptFormer) predict the measured effect of knocking down a gene worse than those models'' static gene embeddings or ESM2 protein embeddings.'
