@@ -1,0 +1,1 @@
+Poné acá las fotos del equipo (JPG o PNG) y referencialas en contenido/integrantes.yml como fotos/nombre.jpg
