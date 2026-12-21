@@ -87,3 +87,18 @@ de diseño del sitio del Departamento. Para actualizar el contenido no hace falt
 
 En el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 La dirección del sitio aparece en esa misma página; es la que hay que pasar al Departamento para enlazarla desde df.uba.ar.
+
+## Publicación en el servidor del DF
+
+Además de GitHub Pages, cada cambio en `main` deja el sitio ya armado (solo HTML, CSS y fotos, sin los `.yml`)
+en la rama [`publicado`](../../tree/publicado). El servidor del DF sirve esa rama y la actualiza solo:
+
+```bash
+# una sola vez, en la carpeta que sirve Apache:
+git clone --branch publicado --single-branch https://github.com/chernolabs/chernolabs.github.io.git /var/www/<carpeta>
+# en el cron (cada 10 minutos):
+*/10 * * * * cd /var/www/<carpeta> && git fetch -q origin publicado && git reset -q --hard origin/publicado
+```
+
+Se usa `fetch` + `reset --hard` (no `pull`) porque la rama se reescribe en cada publicación.
+Conviene que Apache no sirva la carpeta `.git`: `RedirectMatch 404 /\.git`.

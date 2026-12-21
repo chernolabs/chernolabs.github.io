@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -28,6 +28,16 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Armar el sitio (si falla, el detalle del error está acá)
         run: python build.py
+      - name: Guardar el sitio armado en la rama «publicado» (para el servidor del DF)
+        if: github.event_name != 'pull_request'
+        run: |
+          cd _site
+          git init -q -b publicado
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Sitio armado desde ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" publicado
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
